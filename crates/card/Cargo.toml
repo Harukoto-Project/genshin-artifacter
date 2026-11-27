@@ -1,0 +1,21 @@
+[package]
+name = "card"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ab_glyph = "0.2"
+anyhow.workspace = true
+enka.workspace = true
+futures = "0.3"
+image = { version = "0.25", default-features = false, features = ["png", "webp"] }
+jpeg-encoder = "0.6"
+score.workspace = true
+rustybuzz = "0.20"
+serde.workspace = true
+tokio.workspace = true
+serde_json.workspace = true
+tiny-skia = "0.11"
+woff2-patched = "0.4"
