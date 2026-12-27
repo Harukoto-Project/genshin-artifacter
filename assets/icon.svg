@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#1f2a30"/>
+  <rect x="22" y="18" width="62" height="84" rx="8" fill="#33454d"/>
+  <rect x="38" y="26" width="68" height="84" rx="8" fill="#f3efe6"/>
+  <path fill="#c8963e" d="M72 40c5.5 7.5 5.5 14.5 0 22-5.5-7.5-5.5-14.5 0-22zm0 44c-5.5-7.5-5.5-14.5 0-22 5.5 7.5 5.5 14.5 0 22zm-22-22c7.5-5.5 14.5-5.5 22 0-7.5 5.5-14.5 5.5-22 0zm44 0c-7.5 5.5-14.5 5.5-22 0 7.5-5.5 14.5-5.5 22 0z"/>
+  <circle cx="72" cy="62" r="5" fill="#1f2a30"/>
+  <rect x="50" y="92" width="30" height="6" rx="3" fill="#c8963e"/>
+  <rect x="84" y="92" width="10" height="6" rx="3" fill="#d9d2c3"/>
+</svg>
